@@ -1,0 +1,16 @@
+{
+  "name": "apidcm-sl",
+  "version": "1.0.0",
+  "description": "API DICOM para San Lucas - Proxy C-FIND entre frontend y PACS",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dcmjs-dimse": "^0.1.27",
+    "dotenv": "^16.4.7",
+    "express": "^4.19.2"
+  }
+}
